@@ -1,0 +1,11 @@
+com\appsdeveloperblog\keycloak\User.class
+com\appsdeveloperblog\keycloak\UserAdapter.class
+com\appsdeveloperblog\keycloak\VerifyPasswordResponse.class
+com\appsdeveloperblog\keycloak\UsersApiLegacyService.class
+com\appsdeveloperblog\keycloak\PostClaimMapper.class
+com\appsdeveloperblog\keycloak\CustomUserStorageProviderFactory.class
+com\appsdeveloperblog\keycloak\RemoteUserStorageProvider.class
+com\appsdeveloperblog\keycloak\PostSelectionAuthenticatorFactory.class
+com\appsdeveloperblog\keycloak\RemoteUserStorageProviderFactory.class
+com\appsdeveloperblog\keycloak\CustomUserStorageProvider.class
+com\appsdeveloperblog\keycloak\PostSelectionAuthenticator.class
